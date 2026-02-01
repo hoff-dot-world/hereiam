@@ -1,0 +1,13 @@
+{
+	"*name*": "hereiam",
+
+	"*all*": [
+		"LICENSE",
+		"README.md"
+	],
+
+	"hereiam": [
+		"hereiam.c",
+		"Makefile"
+	]
+}
